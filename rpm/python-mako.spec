@@ -1,9 +1,9 @@
 Name:       python3-mako
 Summary:    Mako template library for Python 3
-Version:    1.0.9
+Version:    1.3.12
 Release:    1
 License:    MIT
-URL:        https://www.makotemplates.org/
+URL:        https://github.com/sailfishos/python-mako
 Source0:    %{name}-%{version}.tar.bz2
 BuildArch:      noarch
 BuildRequires:  python3-devel
@@ -26,7 +26,6 @@ scoping semantics.
 %py3_build
 
 %install
-rm -rf %{buildroot}
 %py3_install
 
 %files
